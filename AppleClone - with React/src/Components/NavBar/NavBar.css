@@ -1,0 +1,65 @@
+.nav-bar{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 10px 0;
+    position: sticky;
+    width: 100%;
+    top: 0;
+    background-color: rgb(255, 255, 255, 0.4);
+    backdrop-filter: blur(10px);
+}
+
+.logos{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.logo,.alogo{
+    position: absolute;
+    width: 60px;
+    margin: 0 0;
+}
+
+.logo{
+    animation: logo-spin infinite 15s linear;
+}
+
+ul, a{
+    list-style: none;
+    text-decoration: none;
+    color: black;
+    display: flex;
+    justify-content: space-evenly;
+    gap: 20px;
+    flex-basis: 60%;
+}
+
+.buttons{
+    display: flex;
+    gap: 20px;
+    position: relative;
+}
+
+.buttons img{
+    width: 50px;
+    height: 52px;
+}
+
+.cart{
+    position: absolute;
+    left: 75.3%;
+    transform: translateY(50%);
+}
+
+@keyframes logo-spin {
+
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+}

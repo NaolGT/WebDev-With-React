@@ -1,0 +1,19 @@
+.Sec4{
+    flex-direction: row;
+    justify-content: space-evenly;
+    flex-basis: 90%;
+    padding-top: 0;
+    gap: 15px;
+}
+
+.Sec4-1{
+    background-color: #f3f3f3;
+    margin: 0;
+    width: 50%;
+}
+
+.Sec4-2{
+    background: linear-gradient(to bottom, #8AC7DB, white);
+    margin: 0;
+    width: 50%;
+}

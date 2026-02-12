@@ -1,0 +1,41 @@
+*{
+  font-family: sans-serif;
+}
+
+body{
+  position: relative;
+  margin: 0;
+  padding: 0;
+  max-width: 1920px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+button{
+  padding: 15px 23px;
+  font-size: 22px;
+  border-radius: 50px;
+  border: none;
+  background-color: blue;
+  color: white;
+  margin: 30px 6px;
+  cursor: pointer;
+}
+
+.btn-black{
+  border: 2px solid blue;
+  outline: blue;
+  background: none;
+  color: blue;
+}
+
+.sections{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    /* background-color: black; */
+    /* color: white; */
+    padding-top: 80px;
+    margin-top: 15px;
+}
